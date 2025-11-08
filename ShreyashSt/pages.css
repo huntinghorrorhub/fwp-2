@@ -1,0 +1,104 @@
+/* pages.css — complements your dark luxury theme */
+:root {
+  --primary: #D4A574;
+  --secondary: #A0805C;
+  --accent: #E8C79A;
+  --dark: #1a1410;
+  --darker: #0f0a06;
+  --light: #2a1f18;
+  --text-light: #f5f5f5;
+  --text-secondary: #c4b5a0;
+  --gradient: linear-gradient(135deg, #D4A574 0%, #E8C79A 100%);
+}
+
+/* Hero banners for subpages */
+.sub-hero {
+  min-height: 56vh;
+  padding: 120px 0 60px;
+  position: relative;
+  background: radial-gradient(80% 60% at 75% 10%, rgba(212,165,116,0.08), transparent 60%), var(--dark);
+}
+.sub-hero .section-header { text-align: left; max-width: 900px; }
+.breadcrumbs {
+  display:flex; gap:10px; align-items:center; margin:6px 0 12px;
+  color: var(--text-secondary); font-size: 13px;
+}
+.breadcrumbs a { color: var(--text-secondary); text-decoration:none; }
+.breadcrumbs a:hover { color: var(--primary); }
+
+/* Product spotlight */
+.product-spotlight {
+  background: var(--darker);
+  padding: 60px 0;
+}
+.spotlight-grid {
+  display:grid; grid-template-columns: 1fr; gap: 30px; align-items:center;
+}
+@media(min-width: 992px){ .spotlight-grid { grid-template-columns: 1.2fr .8fr; gap: 60px; } }
+.spot-img {
+  border-radius: 20px; width:100%; object-fit:cover;
+  box-shadow: 0 20px 60px rgba(0,0,0,.45);
+  border: 2px solid rgba(212,165,116,.2);
+}
+.spot-card {
+  background: var(--light); border: 1px solid rgba(212,165,116,.25);
+  border-radius: 20px; padding: 22px; box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+.kv {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px;
+}
+.kv .pill {
+  background: rgba(212,165,116,.08);
+  border: 1px solid rgba(212,165,116,.25);
+  border-radius: 30px; padding: 10px 14px; font-size: 13px; color: var(--text-secondary);
+}
+
+/* Info sections */
+.info-section { padding: 60px 0; background: var(--dark); }
+.info-grid { display:grid; grid-template-columns: 1fr; gap: 22px; }
+@media(min-width: 768px){ .info-grid { grid-template-columns: repeat(3,1fr); } }
+.info-card {
+  background: var(--light); border: 1px solid rgba(212,165,116,.22);
+  border-radius: 16px; padding: 22px; transition: transform .25s ease, box-shadow .3s ease;
+}
+.info-card:hover { transform: translateY(-6px); box-shadow: 0 20px 50px rgba(212,165,116,.25); }
+
+/* Order page widgets */
+.order-wrap { display:grid; grid-template-columns: 1fr; gap: 30px; margin-top: 140px; }
+@media(min-width: 992px){ .order-wrap { grid-template-columns: 1.2fr .8fr; gap: 50px; } }
+.card {
+  background: var(--light); border: 1px solid rgba(212,165,116,.25);
+  border-radius: 18px; padding: 22px; box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+.card h3 { font-family:'Playfair Display',serif; color: var(--text-light); margin-bottom: 12px; }
+
+.item-row {
+  display:flex; gap:14px; align-items:center; padding:12px;
+  border-radius: 12px; background: rgba(212,165,116,.07); border: 1px solid rgba(212,165,116,.15);
+}
+.qty { display:inline-flex; align-items:center; border:1px solid rgba(212,165,116,.35); border-radius:30px; overflow:hidden; }
+.qty button { background:transparent; color:var(--text-light); border:none; padding:8px 12px; }
+.qty input { width:42px; text-align:center; background:transparent; border:none; color:var(--text-light); padding:8px 6px; }
+.summary-line { display:flex; justify-content:space-between; margin:8px 0; color:var(--text-secondary); }
+.summary-total { display:flex; justify-content:space-between; margin-top:12px; font-weight:700; color: var(--text-light); }
+.badges { display:flex; gap:8px; flex-wrap:wrap; margin-top:8px; }
+.tag { border:1px solid rgba(212,165,116,.35); color: var(--text-secondary); border-radius:30px; padding:6px 10px; font-size:12px; }
+.grid-2 { display:grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.grid-3 { display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+.form-control { display:flex; flex-direction:column; gap:6px; }
+.form-control label { font-size: 13px; color: var(--text-secondary); }
+.form-control input, .form-control select, .form-control textarea {
+  background:#1f1712; border:1px solid rgba(212,165,116,.3); color:var(--text-light);
+  padding:12px 14px; border-radius:12px; font-size:14px;
+}
+.form-control input:focus, .form-control select:focus, .form-control textarea:focus { outline:none; border-color: var(--primary); }
+
+/* Mobile helpers */
+@media(max-width: 767px){
+  .spot-img { border-radius: 16px; }
+  .card, .info-card { border-radius: 14px; }
+}
+
+/* Micro animations */
+@keyframes pop { 0%{transform:scale(.95);opacity:.6} 100%{transform:scale(1);opacity:1} }
+.pop-in { animation: pop .35s ease both; }

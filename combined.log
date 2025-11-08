@@ -1,0 +1,5 @@
+{"level":"info","message":"Server is running on port 3000","timestamp":"2025-11-03T07:37:26.860Z"}
+{"level":"error","message":"Error: ENOENT: no such file or directory, stat 'C:\\Users\\GAMING\\Desktop\\Shreyash\\public\\404.html'","timestamp":"2025-11-03T07:37:34.836Z"}
+{"level":"info","message":"::1 - - [03/Nov/2025:07:37:34 +0000] \"GET / HTTP/1.1\" 500 142 \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36\"","timestamp":"2025-11-03T07:37:34.838Z"}
+{"level":"error","message":"Error: ENOENT: no such file or directory, stat 'C:\\Users\\GAMING\\Desktop\\Shreyash\\public\\404.html'","timestamp":"2025-11-03T07:37:35.103Z"}
+{"level":"info","message":"::1 - - [03/Nov/2025:07:37:35 +0000] \"GET /favicon.ico HTTP/1.1\" 500 142 \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36\"","timestamp":"2025-11-03T07:37:35.104Z"}
